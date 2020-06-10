@@ -36,6 +36,7 @@ Each _command_ has the robot _id_, a bool specifying if it is from _yellowteam_ 
 	Field field = 3;
 	uint32 goals_blue = 4;
 	uint32 goals_yellow =5;`
+
 The _environment_ carries the INFO about the _step_, i.e. the time of the current match, the _field _ information, the _frame_, with  ball and robots pose information and the goals from each team.
 
 ## Field
@@ -74,6 +75,7 @@ The field information contains the field width and length as well as the goal's 
     repeated Robot robots_blue = 3;
 }
 `
+
 The frame contains the _ball_, the _robots_yellow_ and the _robots_blue_.
 The _ball_ contains its position in x, y and z as well its speed in the 3 axis.
 Each robot yellow contains it position in x and y and its angle, as well as its speed in x and y and its angular speed.
