@@ -22,6 +22,7 @@ The commands carry the data from multiple commands responsible for robots moving
 	double wheel_left  = 6;
 	double wheel_right = 7;
 }`
+
 `message Commands {
 	repeated Command robot_commands = 1;
 }`
@@ -55,9 +56,9 @@ The field information contains the field width and length as well as the goal's 
     double vx = 4;
     double vy = 5;
     double vz = 6;
-}
+}`
 
-message Robot {
+`message Robot {
     uint32 robot_id = 1;
     double x = 2;
     double y = 3;
@@ -65,9 +66,9 @@ message Robot {
     double vx = 5;
     double vy = 6;
     double vorientation = 7;
-}
+}`
 
-message Frame {
+`message Frame {
     Ball ball = 1;
     repeated Robot robots_yellow = 2;
     repeated Robot robots_blue = 3;
