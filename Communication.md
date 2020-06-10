@@ -48,6 +48,8 @@ The _environment_ carries the INFO about the _step_, i.e. the time of the curren
 
 The field information contains the field width and length as well as the goal's width and depth, as can be seen in the figure below.
 
+[[img/FIELD - labeled.png]]
+
 ## Frame
 
 `message Ball {
