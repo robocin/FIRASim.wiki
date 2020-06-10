@@ -21,9 +21,8 @@ The commands carry the data from multiple commands responsible for robots moving
 	bool   yellowteam  = 2;
 	double wheel_left  = 6;
 	double wheel_right = 7;
-}
-
-message Commands {
+}`
+`message Commands {
 	repeated Command robot_commands = 1;
 }`
 
