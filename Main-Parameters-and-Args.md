@@ -17,7 +17,7 @@ Usually 3 or 5.
 
 # PHYSICS / WORLD
 ## DesiredFPS
-When is going to be trained (and so it's necessary an accelerated environment and with no graphic show) set the value to **800**. If the purpose is just to test the environmen, set to **60**.
+When is going to be trained (and so it's necessary an accelerated environment and with no graphic show) set the value to **800**. If the purpose is just to test the environment, set to **60**.
 
 **Important**: When used the graphic interface the maximum FPS is automatically set to 60.
 
