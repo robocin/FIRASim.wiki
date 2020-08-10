@@ -1,6 +1,12 @@
 The FIRASim communication is thought Google ProtoBuf (v.3 or up, as described in ReadME). It consists in receiving the packages with the command to the robots (wheel speeds) and sending the Vision Buffer to strategy code.
 
-Here, it will be described which INFO are being passed in each Package.
+Here, it will be described which INFO are being passed in each Package,as well the IP Address and Port used to communication.
+
+#IP Address
+
+The  Vision Communication is via Multicast. In this way, the sender can transmit the message for more than one recivers. For that, the range of IP Address must be in range 224.0.0.0 to 239.255.255.255. By default, the IP used in FiraSimulator is 224.0.0.1. The port used to send the message is 10020.
+
+The receiver port (which receives the INFO with the commands) is located in the port 20011.
 
 # Packet
 The Packet corresponds to the information received by simulator.
