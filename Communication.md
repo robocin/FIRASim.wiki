@@ -2,7 +2,7 @@ The FIRASim communication is thought Google ProtoBuf (v.3 or up, as described in
 
 Here, it will be described which INFO are being passed in each Package,as well the IP Address and Port used to communication.
 
-#IP Address
+# IP Address
 
 The  Vision Communication is via Multicast. In this way, the sender can transmit the message for more than one recivers. For that, the range of IP Address must be in range 224.0.0.0 to 239.255.255.255. By default, the IP used in FiraSimulator is 224.0.0.1. The port used to send the message is 10020.
 
